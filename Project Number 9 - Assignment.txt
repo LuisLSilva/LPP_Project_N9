@@ -1,0 +1,21 @@
+
+
+English:
+
+Complete the attached project. Comments that include instructions must be removed, some instructions must be completed, and code must be added so that the project compiles and runs.
+
+Add comments that indicate which exceptions were generated and explain why. In particular, explain in detail what happens in each of the situations highlighted in the code (examples 1 to 6).
+
+
+Português:
+
+Completar o projeto em anexo. Os comentários que incluem instruções devem ser retirados, algumas instruções devem ser completadas e deve ser acrescentado o código em falta de forma a que o projeto compile e execute.
+
+Acrescentar comentários que indiquem quais as exceções geradas e explicar porquê. Particularmente, explicar detalhadamente o que acontece em cada uma das situações assinaladas no código (exemplos 1 a 6).
+
+
+References:
+
+    https://www.tutorialspoint.com/java/java_exceptions.htm
+    https://www.geeksforgeeks.org/types-of-exception-in-java-with-examples/
+    https://www.geeksforgeeks.org/checked-vs-unchecked-exceptions-in-java/
